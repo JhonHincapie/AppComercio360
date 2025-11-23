@@ -1,16 +1,23 @@
-# React + Vite
+Comercio360
+Comercio 360 es una plataforma digital diseñada para mejorar la gestión administrativa y operativa de pequeños tenderos y comerciantes minoristas en Colombia. A través de un sistema sencillo, accesible y eficiente, la aplicación permite registrar ventas, gestionar compras a proveedores, controlar inventario en tiempo real, generar reportes financieros y facilitar la toma de decisiones basadas en datos.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+El proyecto surge como respuesta a las limitaciones tecnológicas que enfrentan los microcomercios, quienes tradicionalmente llevan su administración de forma manual, lo que deriva en pérdidas económicas, errores en el registro, desabastecimientos y baja competitividad frente a grandes cadenas del mercado.
 
-Currently, two official plugins are available:
+Objetivo General: Desarrollar una plataforma digital funcional e intuitiva que permita a pequeños tenderos mejorar sus procesos de gestión de ventas, compras e inventario, facilitando la toma de decisiones y contribuyendo a la sostenibilidad y modernización de sus comercios.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Objetivos Específicos: -Identificar las necesidades y problemáticas relacionadas con la gestión operativa de los tenderos.
 
-## React Compiler
+-Diseñar la arquitectura del sistema, sus módulos y componentes funcionales.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+-Desarrollar un prototipo funcional mediante metodologías ágiles.
 
-## Expanding the ESLint configuration
+Instalación (Guía básica): Clona el repositorio:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+git clone https://github.com/JhonHincapie/comercio360.git
+
+Instala dependencias: npm install
+
+Configura la base de datos según el archivo .env.example.
+
+Ejecuta el proyecto en modo desarrollo: npm start
+
